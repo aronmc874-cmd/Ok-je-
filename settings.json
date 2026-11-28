@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Serverous.aternos.me:61764",
+    "ip": "Serverous.aternos.me",
     "port": 61764,
     "version": "1.20.1",
     "try-creative": false
