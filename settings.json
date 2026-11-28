@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "AnuzzBot",
+    "username": "SERVEROUS",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "AnuzzRec.aternos.me",
-    "port": 47668,
+    "ip": "Serverous.aternos.me:61764",
+    "port": 61764,
     "version": "1.20.1",
     "try-creative": false
   },
